@@ -50,4 +50,6 @@ export interface Env {
   ADHKAAR_LINK: string;
   QURAN_ZIP_FILE_LINK: string;
   QURAN_PAGES_LINK: string;
+  QURAN_TALL_ZIP_FILE_LINK?: string;
+  QURAN_TALL_PAGES_LINK?: string;
 }

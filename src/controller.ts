@@ -43,7 +43,9 @@ app.get('/resources/links', (c) => {
     translationLink: c.env.TRANSLATION_LINK,
     adhkaarLink: c.env.ADHKAAR_LINK,
     quranZipFileLink: c.env.QURAN_ZIP_FILE_LINK,
-    quranPagesLink: c.env.QURAN_PAGES_LINK
+    quranPagesLink: c.env.QURAN_PAGES_LINK,
+    quranTallZipFileLink: c.env.QURAN_TALL_ZIP_FILE_LINK,
+    quranTallPagesLink: c.env.QURAN_TALL_PAGES_LINK
   });
 });
 
